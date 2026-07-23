@@ -113,7 +113,7 @@ Modifikasi project ini agar menjadi **Form Sederhana** dengan:
 - [x] Tampilkan data yang diinput setelah Submit
 
 ### Hasil Implementasi
-![Hasil Implementasi](img.png)
+<img width="360" height="600" alt="image" src="https://github.com/user-attachments/assets/3f4d5cdf-79e5-482e-aaa5-1708c4adf57b" />
 
 ---
 
