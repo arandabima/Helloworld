@@ -1,0 +1,5 @@
+- [x] Tambahkan state untuk NIM/NIP di `GreetingScreen.kt`
+- [x] Tambahkan TextField untuk NIM/NIP
+- [x] Sesuaikan label dan logika submit
+- [x] Perbarui tampilan hasil submit untuk menampilkan Nama dan NIM/NIP
+- [x] Verifikasi perubahan dengan Preview
